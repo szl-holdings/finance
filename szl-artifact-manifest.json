@@ -1,0 +1,79 @@
+﻿{
+    "schema":  "szl.finance-space-artifact/v2",
+    "source_repository":  "szl-holdings/vertical-services",
+    "source_revision":  "9e3fd501e50a871e37b3c5ddafee3d76fc640301",
+    "space_repository":  "SZLHOLDINGS/finance",
+    "artifact_set_sha256":  "99361ee8631fa4ae344aa61353587b91a7dfd2f7459d287c2d1a22d88125c04d",
+    "files":  [
+                  {
+                      "path":  ".env.example",
+                      "bytes":  360,
+                      "sha256":  "23deacfb555769616feafe9180e6c1f04c087de9601719b1243e1e9ccccb2918"
+                  },
+                  {
+                      "path":  "__pycache__/app.cpython-311.pyc",
+                      "bytes":  8449,
+                      "sha256":  "e3bcdaa073661ecb70234d30e691f50d8a7ddeaab41028d0715d8f7c838817c8"
+                  },
+                  {
+                      "path":  "__pycache__/engine.cpython-311.pyc",
+                      "bytes":  16215,
+                      "sha256":  "74f1e880e1e364d88181a138a4680c11a7f5d656ddb863d07010668e75e9d6b5"
+                  },
+                  {
+                      "path":  "__pycache__/feed.cpython-311.pyc",
+                      "bytes":  4814,
+                      "sha256":  "b6fea5187efc2d5daec8cfbb75f75e7a0c0fd84d1ee9a67799a447fd553b91e2"
+                  },
+                  {
+                      "path":  "__pycache__/receipts.cpython-311.pyc",
+                      "bytes":  4609,
+                      "sha256":  "c4514cc6ef5b0f4d2334bbf42d12c4ceb0e9f00270c6d09bcfeb5588b8b2c6fc"
+                  },
+                  {
+                      "path":  "app.py",
+                      "bytes":  4938,
+                      "sha256":  "97a363e49e1a5a5f8aaf38b97efa08031b46b3fc84bf203a4d447849927a0673"
+                  },
+                  {
+                      "path":  "Dockerfile",
+                      "bytes":  531,
+                      "sha256":  "3f43dedec4b4561a60f6cd4dff5416bc54efba552b39dc425e570b85fb496966"
+                  },
+                  {
+                      "path":  "engine.py",
+                      "bytes":  7823,
+                      "sha256":  "d5881786f88cb22341a10e14008837ccdc48bfcca73fbc3914ea2ad7a789b153"
+                  },
+                  {
+                      "path":  "feed.py",
+                      "bytes":  2493,
+                      "sha256":  "c2ba1db72a6a77ef7b74891f4ea65aa07ef3cd93ffb0b9cc80005e7c8aa5f7a2"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  597,
+                      "sha256":  "dea81cabfc33bb8bf5d418d30f3114c81b6840f7459f83ed8fa13a7852e5921c"
+                  },
+                  {
+                      "path":  "receipts.py",
+                      "bytes":  2497,
+                      "sha256":  "ebd3c00f6de03a6a96db952c88434a7e1f5d1e5d40aad3981ff4e2485b3dfe11"
+                  },
+                  {
+                      "path":  "requirements.txt",
+                      "bytes":  61,
+                      "sha256":  "838b3222b2589a46f50dde5814edd6501117596cdc450e2e9c11e266f5bd7983"
+                  },
+                  {
+                      "path":  "static/console.html",
+                      "bytes":  8073,
+                      "sha256":  "8e0fdd5501abaa910c757206097b257f2f61a028b1899e3dcf95c27e64c28e55"
+                  },
+                  {
+                      "path":  "static/panels.html",
+                      "bytes":  3004,
+                      "sha256":  "4f54e336a8200f3608eb22370a01c9cd12f56a6a97bdf001179cbc066cc6d5d9"
+                  }
+              ]
+}

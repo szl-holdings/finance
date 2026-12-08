@@ -1,0 +1,16 @@
+{
+  "artifact_set_sha256": "0cb480660ac8e676731b5a83599dc2a1287538ed189dda9b6494d6e9777397e0",
+  "forge": null,
+  "hf_repository": "SZLHOLDINGS/finance",
+  "landing_sha256": "1cf3d1e715d42d80c7013b6c852ebf2d8251caab983944b30ce569ce37e2b426",
+  "panels_sha256": "1cf3d1e715d42d80c7013b6c852ebf2d8251caab983944b30ce569ce37e2b426",
+  "product_source": "https://github.com/szl-holdings/a11oy/tree/main/verticals/puriq-markets",
+  "public_experience": "4.0.0",
+  "slug": "finance",
+  "source_repository": "szl-holdings/a11oy",
+  "source_revision": "fe6f150926a2a4f41039a7a0cf6b7729da48c90d",
+  "title": "PURIQ Finance",
+  "upstream": "https://szlholdings-a11oy.hf.space/api/a11oy/v1/finance/overview",
+  "vertical": "FINANCIAL INTELLIGENCE",
+  "workflow_run_id": 47651223519
+}
