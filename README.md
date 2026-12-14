@@ -2,10 +2,21 @@
 
 Operational GitHub-side source mirror of the Hugging Face Space [SZLHOLDINGS/finance](https://huggingface.co/spaces/SZLHOLDINGS/finance), wired by the estate wiring lap on 2026-12-08. This repo carries the Space frontend, backend and Dockerfile so the app builds and runs from GitHub, aligned with the live Space.
 
+## Scope and data boundary
+
+This repository is the operational GitHub-side source mirror of the Hugging Face Space SZLHOLDINGS/finance and carries the Space frontend, backend and Dockerfile. The Space supports inspection of financial observations, modeled scenarios and decision evidence with their provenance and limits. Whether the repository is non-clinical is UNKNOWN; the excerpt states no patient-data, PHI or synthetic-only data policy.
+
 ## Run it
 
 - ```bash
 docker build -t finance . && docker run -p 7860:7860 finance
+## What this is NOT
+
+- An HTTP success establishes reachability only; reliance on a result requires inspection of the returned evidence state.
+- The Space card grants no action authority, and observed evidence, modeled analysis and human approval remain separate.
+- A receipt-integrity check does not establish output accuracy, signer authority or operational readiness.
+- The mirror is not a complete copy of the Space tree: 21 text files were mirrored, and the excerpt lists files skipped as binary or larger than 256KB.
+
 ```
 - Live instance: https://huggingface.co/spaces/SZLHOLDINGS/finance
 
